@@ -24,3 +24,7 @@ command -v worktree &>/dev/null && eval "$(worktree shell)"
 
 # zsh-syntax-highlighting (must be last)
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
+ccopy() {
+  osascript -e "set the clipboard to POSIX file \"$(grealpath -m "$1")\""
+}
